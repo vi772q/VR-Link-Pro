@@ -1,0 +1,20 @@
+# Build outputs
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Runtime logs, private configs & backups (NEVER commit)
+*.log
+*.bak
+*.tmp
+session.json
+steamvr.vrsettings
+config.vdf
+openvrpaths.vrpath
+VR_LIVE_STATUS.txt
+VR_BENCHMARK_REPORT.txt
+.vrlink_state.json
+vr_custom_games.json
+*.vrmanifest
